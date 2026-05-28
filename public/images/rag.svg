@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800" width="1200" height="800">
+  <defs>
+    <linearGradient id="ragBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#1a0b3a"/>
+      <stop offset="1" stop-color="#0a0418"/>
+    </linearGradient>
+    <linearGradient id="ragAccent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#8b5cf6"/>
+      <stop offset="1" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#ragBg)"/>
+  <g opacity="0.18" stroke="#8b5cf6" stroke-width="2" fill="none">
+    <circle cx="200" cy="180" r="40"/>
+    <circle cx="420" cy="140" r="40"/>
+    <circle cx="320" cy="320" r="40"/>
+    <circle cx="560" cy="280" r="40"/>
+    <line x1="200" y1="180" x2="420" y2="140"/>
+    <line x1="200" y1="180" x2="320" y2="320"/>
+    <line x1="420" y1="140" x2="560" y2="280"/>
+    <line x1="320" y1="320" x2="560" y2="280"/>
+  </g>
+  <text x="80" y="500" font-family="Arial, sans-serif" font-size="44" fill="#22d3ee" font-weight="bold" letter-spacing="4">MLOps · LANGCHAIN · CHROMADB</text>
+  <text x="80" y="600" font-family="Arial, sans-serif" font-size="96" fill="#ffffff" font-weight="bold">RAG Pipeline</text>
+  <text x="80" y="700" font-family="Arial, sans-serif" font-size="96" fill="url(#ragAccent)" font-weight="bold">Optimizer</text>
+</svg>
